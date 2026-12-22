@@ -1,0 +1,23 @@
+# WildWatch backend — exact versions tested together. All have pre-built Windows wheels for
+# Python 3.12, 3.13 and 3.14, so nothing is compiled from source.
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+python-multipart==0.0.37
+httpx==0.29.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0      # sklearn.cluster.HDBSCAN
+numba==0.68.1
+llvmlite==0.50.0
+librosa==1.0.1
+soundfile==0.14.0         # WAV/FLAC/OGG/MP3 decoding
+pillow==13.0.0
+imageio-ffmpeg==0.8.2    # bundled ffmpeg: video key frames + audio track
+chromadb==1.5.9
+umap-learn==0.6.1         # Discovery Map (falls back to t-SNE if it is missing)
+pynndescent==0.8.1
+
+# Optional, only for local .eim models on Linux/macOS (not Windows):
+# edge_impulse_linux
+# opencv-python

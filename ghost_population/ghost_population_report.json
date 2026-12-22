@@ -1,0 +1,235 @@
+{
+  "metrics": {
+    "cal_cv_roc_auc": 0.9566,
+    "cal_cv_brier": 0.0839,
+    "cal_cv_accuracy": 0.8892
+  },
+  "regional_summary": [
+    {
+      "region": "CENTRAL",
+      "any_reported_det_w0": 0.7,
+      "any_reported_det_w3": 0.64,
+      "naive_delta": -0.06,
+      "occ_prob_w0": 0.586,
+      "occ_prob_w3": 0.4428,
+      "true_delta": -0.1432,
+      "uncertainty": 0.3288
+    },
+    {
+      "region": "NORTH",
+      "any_reported_det_w0": 0.695,
+      "any_reported_det_w3": 0.53,
+      "naive_delta": -0.165,
+      "occ_prob_w0": 0.5552,
+      "occ_prob_w3": 0.4439,
+      "true_delta": -0.1113,
+      "uncertainty": 0.4236
+    },
+    {
+      "region": "SOUTH",
+      "any_reported_det_w0": 0.665,
+      "any_reported_det_w3": 0.78,
+      "naive_delta": 0.115,
+      "occ_prob_w0": 0.5552,
+      "occ_prob_w3": 0.5313,
+      "true_delta": -0.0239,
+      "uncertainty": 0.3008
+    }
+  ],
+  "trend_counts": {
+    "STABLE_OR_MODERATE": 374,
+    "GENUINE_LOCAL_LOSS": 149,
+    "MISLEADING_FALSE_INCREASE": 46,
+    "GHOST_POPULATION_FALSE_DECLINE": 31
+  },
+  "verification_budget_used": 30,
+  "verification_budget_limit": 30,
+  "selected_sites_count": 20,
+  "selected_sites_by_region": {
+    "CENTRAL": 6,
+    "NORTH": 8,
+    "SOUTH": 6
+  },
+  "selected_sites": [
+    {
+      "site_id": "SITE-113",
+      "region": "CENTRAL",
+      "audit_cost": 3,
+      "mean_uncertainty": 0.4446,
+      "weighted_loss_risk": 11.3614,
+      "ghost_discrepancy": 6.8119,
+      "priority_score": 21.3373
+    },
+    {
+      "site_id": "SITE-073",
+      "region": "CENTRAL",
+      "audit_cost": 3,
+      "mean_uncertainty": 0.2058,
+      "weighted_loss_risk": 9.2576,
+      "ghost_discrepancy": 10.7369,
+      "priority_score": 19.6665
+    },
+    {
+      "site_id": "SITE-001",
+      "region": "CENTRAL",
+      "audit_cost": 2,
+      "mean_uncertainty": 0.3853,
+      "weighted_loss_risk": 7.3821,
+      "ghost_discrepancy": 7.7266,
+      "priority_score": 15.7069
+    },
+    {
+      "site_id": "SITE-040",
+      "region": "CENTRAL",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.4714,
+      "weighted_loss_risk": 4.9041,
+      "ghost_discrepancy": 8.4294,
+      "priority_score": 12.5136
+    },
+    {
+      "site_id": "SITE-041",
+      "region": "CENTRAL",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.4106,
+      "weighted_loss_risk": 4.6002,
+      "ghost_discrepancy": 7.3917,
+      "priority_score": 11.4174
+    },
+    {
+      "site_id": "SITE-074",
+      "region": "CENTRAL",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.1222,
+      "weighted_loss_risk": 4.4019,
+      "ghost_discrepancy": 7.4057,
+      "priority_score": 10.5502
+    },
+    {
+      "site_id": "SITE-047",
+      "region": "NORTH",
+      "audit_cost": 2,
+      "mean_uncertainty": 0.5128,
+      "weighted_loss_risk": 7.8841,
+      "ghost_discrepancy": 8.5479,
+      "priority_score": 17.1257
+    },
+    {
+      "site_id": "SITE-114",
+      "region": "NORTH",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.6664,
+      "weighted_loss_risk": 6.3399,
+      "ghost_discrepancy": 9.5417,
+      "priority_score": 15.6135
+    },
+    {
+      "site_id": "SITE-062",
+      "region": "NORTH",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.5244,
+      "weighted_loss_risk": 5.329,
+      "ghost_discrepancy": 11.8816,
+      "priority_score": 14.9831
+    },
+    {
+      "site_id": "SITE-015",
+      "region": "NORTH",
+      "audit_cost": 2,
+      "mean_uncertainty": 0.3865,
+      "weighted_loss_risk": 6.8545,
+      "ghost_discrepancy": 5.5724,
+      "priority_score": 13.8409
+    },
+    {
+      "site_id": "SITE-039",
+      "region": "NORTH",
+      "audit_cost": 2,
+      "mean_uncertainty": 0.3028,
+      "weighted_loss_risk": 3.5208,
+      "ghost_discrepancy": 12.5622,
+      "priority_score": 12.1678
+    },
+    {
+      "site_id": "SITE-044",
+      "region": "NORTH",
+      "audit_cost": 2,
+      "mean_uncertainty": 0.255,
+      "weighted_loss_risk": 2.7327,
+      "ghost_discrepancy": 13.0872,
+      "priority_score": 11.1526
+    },
+    {
+      "site_id": "SITE-026",
+      "region": "NORTH",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.4957,
+      "weighted_loss_risk": 2.7895,
+      "ghost_discrepancy": 8.9419,
+      "priority_score": 9.6465
+    },
+    {
+      "site_id": "SITE-004",
+      "region": "NORTH",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.415,
+      "weighted_loss_risk": 2.8994,
+      "ghost_discrepancy": 7.6182,
+      "priority_score": 8.9883
+    },
+    {
+      "site_id": "SITE-031",
+      "region": "SOUTH",
+      "audit_cost": 2,
+      "mean_uncertainty": 0.4033,
+      "weighted_loss_risk": 7.744,
+      "ghost_discrepancy": 9.2712,
+      "priority_score": 17.0582
+    },
+    {
+      "site_id": "SITE-009",
+      "region": "SOUTH",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.1915,
+      "weighted_loss_risk": 4.1054,
+      "ghost_discrepancy": 9.6772,
+      "priority_score": 11.3796
+    },
+    {
+      "site_id": "SITE-099",
+      "region": "SOUTH",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.3362,
+      "weighted_loss_risk": 3.8117,
+      "ghost_discrepancy": 9.8604,
+      "priority_score": 11.3203
+    },
+    {
+      "site_id": "SITE-096",
+      "region": "SOUTH",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.2076,
+      "weighted_loss_risk": 5.9319,
+      "ghost_discrepancy": 2.8321,
+      "priority_score": 10.7292
+    },
+    {
+      "site_id": "SITE-088",
+      "region": "SOUTH",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.2866,
+      "weighted_loss_risk": 2.1209,
+      "ghost_discrepancy": 9.7919,
+      "priority_score": 8.6505
+    },
+    {
+      "site_id": "SITE-083",
+      "region": "SOUTH",
+      "audit_cost": 1,
+      "mean_uncertainty": 0.2973,
+      "weighted_loss_risk": 0.3232,
+      "ghost_discrepancy": 10.9805,
+      "priority_score": 6.5695
+    }
+  ]
+}

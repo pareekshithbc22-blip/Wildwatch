@@ -1,0 +1,92 @@
+{
+ "asian_elephant": {
+  "file": "Elephas maximus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elephas_maximus.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "bengal_tiger": {
+  "file": "Panthera tigris tigris.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Panthera_tigris_tigris.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "dhole": {
+  "file": "Dhole.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dhole.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "gaur": {
+  "file": "Gaur (Bos gaurus).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gaur_(Bos_gaurus).jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "greater_flamingo": {
+  "file": "Phoenicopterus roseus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_roseus.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "indian_leopard": {
+  "file": "Indian leopard (Panthera pardus fusca).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Indian_leopard_(Panthera_pardus_fusca).jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "indian_peafowl": {
+  "file": "Pavo cristatus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pavo_cristatus.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "malabar_whistling_thrush": {
+  "file": "Malabar Whistling Thrush by N.A. Nazeer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Malabar_Whistling_Thrush_by_N.A._Nazeer.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "nilgiri_flycatcher": {
+  "file": "Nilgiri Flycatcher.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nilgiri_Flycatcher.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "nilgiri_langur": {
+  "file": "Nilgiri langur.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nilgiri_langur.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "nilgiri_laughingthrush": {
+  "file": "Trochalopteron cachinnans by Davidraju (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trochalopteron_cachinnans_by_Davidraju_(cropped).jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "nilgiri_tahr": {
+  "file": "Nilgiri Tahr.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nilgiri_Tahr.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "red_whiskered_bulbul": {
+  "file": "Red-whiskered Bulbul.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Red-whiskered_Bulbul.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "sambar": {
+  "file": "Rusa unicolor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rusa_unicolor.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ },
+ "western_reef_heron": {
+  "file": "Egretta gularis.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Egretta_gularis.jpg",
+  "license": "See Wikimedia Commons file page",
+  "author": "Wikimedia Commons contributors"
+ }
+}

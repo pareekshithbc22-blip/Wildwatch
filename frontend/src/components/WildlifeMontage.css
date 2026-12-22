@@ -1,0 +1,16 @@
+/* ---- Start Identifying montage ---- */
+@keyframes ww-shot-in { from { opacity: 0; transform: translateY(26px) scale(.92); filter: blur(6px) } to { opacity: 1; transform: none; filter: none } }
+@keyframes ww-shot-zoom { from { transform: scale(1.18) } to { transform: scale(1.02) } }
+@keyframes ww-line-in { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+@keyframes ww-fade-in { from { opacity: 0 } to { opacity: 1 } }
+@keyframes ww-out { to { opacity: 0; transform: scale(1.04) } }
+@keyframes ww-progress { from { width: 0 } to { width: 100% } }
+.ww-montage { animation: ww-fade-in .35s ease both; }
+.ww-strip { animation: ww-out .35s ease 1.85s forwards; }
+.ww-shot { opacity: 0; animation: ww-shot-in .75s cubic-bezier(.2,.7,.2,1) both; }
+.ww-shot-img { animation: ww-shot-zoom 2.4s ease-out both; }
+.ww-line { opacity: 0; animation: ww-line-in .7s ease .85s forwards, ww-out .35s ease 1.85s forwards; }
+.ww-progress { animation: ww-progress 2.2s linear both; }
+@media (prefers-reduced-motion: reduce) {
+  .ww-shot, .ww-shot-img, .ww-line { animation-duration: .01s; animation-delay: 0s !important; }
+}
