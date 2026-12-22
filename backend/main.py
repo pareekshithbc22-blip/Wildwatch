@@ -52,6 +52,8 @@ IMAGE_EXT = {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
 VIDEO_EXT = {".mp4", ".mov", ".m4v", ".webm", ".avi"}
 MAX_UPLOAD = 200 * 1024 * 1024
 
+FRONTEND_DIST = Path(__file__).resolve().parent.parent / "frontend" / "dist"
+
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
@@ -214,7 +216,6 @@ def analyze_sample(case_id: str, persist: bool = True):
     if not files:
         raise HTTPException(404, "Unknown sample case")
     img, aud, md = files
-    # copy so each run is its own observation with its own media URL
     img2 = aud2 = None
     if img:
         img2 = config.MEDIA_DIR / f"sample_{uuid.uuid4().hex[:8]}{img.suffix}"
@@ -689,3 +690,21 @@ def reset(confirm: bool = False):
     spectrogram_archive.clear()
     ensure_seed()
     return {"ok": True, "observations": store.count()}
+
+
+# ------------------------------------------------- frontend static / SPA
+if (FRONTEND_DIST / "assets").exists():
+    app.mount("/assets", StaticFiles(directory=FRONTEND_DIST / "assets"), name="frontend_assets")
+
+
+@app.get("/{full_path:path}", include_in_schema=False)
+async def serve_spa(full_path: str):
+    if full_path.startswith("api/"):
+        raise HTTPException(404, "Not found")
+    candidate = FRONTEND_DIST / full_path
+    if full_path and candidate.is_file():
+        return FileResponse(candidate)
+    index_file = FRONTEND_DIST / "index.html"
+    if index_file.is_file():
+        return FileResponse(index_file)
+    return JSONResponse({"detail": "Frontend build not found"}, status_code=404)
