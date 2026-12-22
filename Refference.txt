@@ -1,0 +1,5 @@
+Referenced Open-Source Projects (Reference Only - Not Copied)
+- ESC-50 Benchmark: https://github.com/karolpiczak/esc-50
+- BirdCLEF Baseline: https://github.com/kahst/BirdCLEF-Baseline
+- Microsoft MegaDetector Acoustic: https://microsoft.github.io/MegaDetector-Acoustic/
+- BirdCLEF Audio Classification Reference: https://github.com/NecmiKural/birdclef-2026-audio-classification/blob/main/README.md

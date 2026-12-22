@@ -1,0 +1,20 @@
+Image Datasets (Kaggle)
+- Animal Image Dataset (90 Different Animals): https://www.kaggle.com/datasets/iamsouravbanerjee/animal-image-dataset-90-different-animals (quota: 90)
+- Wildlife Animals Images: https://www.kaggle.com/datasets/anshulmehtakaggl/wildlife-animals-images (quota: 20)
+- Wild Animals Images: whenamancodes/wild-animals-images (quota: 20; verify URL in Kaggle UI)
+- Reptiles and Amphibians Image Dataset: https://www.kaggle.com/datasets/vencerlanz09/reptiles-and-amphibians-image-dataset/code (quota: 25)
+- Indian Snake: aishanikaggle/indian-snake (quota: 20; verify URL in Kaggle UI)
+- 165 Different Snakes Species: goelyash/165-different-snakes-species (quota: 25; verify URL in Kaggle UI)
+- 200k images of birds (iNaturalist): https://www.kaggle.com/datasets/sharansmenon/inatbirds100k (quota: 35)
+
+Audio Datasets (Kaggle)
+- Animal Condition Classification Dataset
+- Animal Sound Archive Berlin
+- Animal Sounds Classification (ASC24)
+- BirdCLEF+ 2025 SED models p
+- BirdCLEF+ 2025 Species Images
+- BirdCLEF+ 2025, MelSPECS (5 sec)
+- Esc-50 / ESC-50 / ESC-50 Environmental Sound Classification
+- Sound Classification of Animal Voice
+- Sounds of Animals
+- UrbanSound8K
